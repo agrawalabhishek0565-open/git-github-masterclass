@@ -15,3 +15,10 @@ experiments while learning Git and GitHub.
 - Forking
 - Branching
 - Pull Requests
+
+- ## My Learning Goals
+
+- Understand Git deeply.
+- Contribute to open source.
+- Participate in hackathons.
+- Make my first Pull Request.
